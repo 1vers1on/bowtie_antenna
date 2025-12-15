@@ -1,0 +1,87 @@
+(footprint "Antenna_Bowtie"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -7.8 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fdbfb50c-ec48-4ce3-a27b-f02b5834f7b8")
+		(effects
+			(font (size 1 1) (thickness 0.1))
+		)
+	)
+	(property "Value" "Antenna_Bowtie"
+		(at 0 -6.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c414f8cd-c17a-44a1-a370-f8bf12ab291a")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d01cd4c6-447a-4a4f-a331-05090bfa552b")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81b4fef3-a16d-4589-a979-aa4b5618d994")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_poly
+		(pts
+			(xy -46.285429 -30.017661) (xy -46.285429 29.982339) (xy -1.285429 -0.017661)
+		)
+		(stroke (width 0.1) (type solid))
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "5271baeb-1445-4bf1-9e40-14c56dc619db")
+	)
+	(fp_poly
+		(pts
+			(xy 46.323508 29.982339) (xy 46.323508 -30.017661) (xy 1.323508 -0.017661)
+		)
+		(stroke (width 0.1) (type solid))
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "2b6d1cf1-3a92-4dfa-beb5-8c6ad89aeb2d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -4.8 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d458bc4c-e97e-45a6-9113-9958180e995c")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.285429 -0.017661 90)
+		(size 0.97 0.935)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "dac9fb87-6c90-4000-b948-21718ce6cf78")
+	)
+	(pad "2" smd roundrect
+		(at 1.323508 -0.017661 90)
+		(size 0.97 0.935)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "85a7812c-a895-486d-8f08-7d1a53c6644f")
+	)
+	(embedded_fonts no)
+)
